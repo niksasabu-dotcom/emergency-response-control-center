@@ -1,0 +1,168 @@
+0 verbose cli /usr/bin/node /usr/bin/npm
+1 info using npm@10.8.2
+2 info using node@v20.20.2
+3 silly config load:file:/usr/lib/node_modules/npm/npmrc
+4 silly config load:file:/home/ubuntu/.npmrc
+5 silly config load:file:/usr/etc/npmrc
+6 verbose title npm install mysql2
+7 verbose argv "install" "mysql2"
+8 verbose logfile logs-max:10 dir:/home/ubuntu/.npm/_logs/2026-05-18T16_20_42_444Z-
+9 verbose logfile /home/ubuntu/.npm/_logs/2026-05-18T16_20_42_444Z-debug-0.log
+10 silly packumentCache heap:489160704 maxSize:122290176 maxEntrySize:61145088
+11 silly logfile done cleaning log files
+12 silly idealTree buildDeps
+13 silly fetch manifest mysql2@*
+14 silly packumentCache full:https://registry.npmjs.org/mysql2 cache-miss
+15 http fetch GET 200 https://registry.npmjs.org/mysql2 143ms (cache revalidated)
+16 silly packumentCache full:https://registry.npmjs.org/mysql2 set size:849175 disposed:false
+17 silly fetch manifest @types/node@>= 8
+18 silly packumentCache full:https://registry.npmjs.org/@types%2fnode cache-miss
+19 http fetch GET 200 https://registry.npmjs.org/@types%2fnode 277ms (cache updated)
+20 silly packumentCache full:https://registry.npmjs.org/@types%2fnode set size:undefined disposed:false
+21 silly placeDep ROOT mysql2@3.22.3 OK for:  want: *
+22 silly placeDep ROOT @types/node@25.9.0 OK for: mysql2@3.22.3 want: >= 8
+23 silly fetch manifest aws-ssl-profiles@^1.1.2
+24 silly packumentCache full:https://registry.npmjs.org/aws-ssl-profiles cache-miss
+25 http fetch GET 200 https://registry.npmjs.org/aws-ssl-profiles 41ms (cache revalidated)
+26 silly packumentCache full:https://registry.npmjs.org/aws-ssl-profiles set size:13721 disposed:false
+27 silly fetch manifest denque@^2.1.0
+28 silly packumentCache full:https://registry.npmjs.org/denque cache-miss
+29 http fetch GET 200 https://registry.npmjs.org/denque 30ms (cache revalidated)
+30 silly packumentCache full:https://registry.npmjs.org/denque set size:62908 disposed:false
+31 silly fetch manifest generate-function@^2.3.1
+32 silly packumentCache full:https://registry.npmjs.org/generate-function cache-miss
+33 http fetch GET 200 https://registry.npmjs.org/generate-function 25ms (cache revalidated)
+34 silly packumentCache full:https://registry.npmjs.org/generate-function set size:22290 disposed:false
+35 silly fetch manifest long@^5.3.2
+36 silly packumentCache full:https://registry.npmjs.org/long cache-miss
+37 http fetch GET 200 https://registry.npmjs.org/long 28ms (cache revalidated)
+38 silly packumentCache full:https://registry.npmjs.org/long set size:80704 disposed:false
+39 silly fetch manifest lru.min@^1.1.4
+40 silly packumentCache full:https://registry.npmjs.org/lru.min cache-miss
+41 http fetch GET 200 https://registry.npmjs.org/lru.min 98ms (cache revalidated)
+42 silly packumentCache full:https://registry.npmjs.org/lru.min set size:51593 disposed:false
+43 silly fetch manifest named-placeholders@^1.1.6
+44 silly packumentCache full:https://registry.npmjs.org/named-placeholders cache-miss
+45 http fetch GET 200 https://registry.npmjs.org/named-placeholders 27ms (cache revalidated)
+46 silly packumentCache full:https://registry.npmjs.org/named-placeholders set size:20384 disposed:false
+47 silly fetch manifest sql-escaper@^1.3.3
+48 silly packumentCache full:https://registry.npmjs.org/sql-escaper cache-miss
+49 http fetch GET 200 https://registry.npmjs.org/sql-escaper 25ms (cache revalidated)
+50 silly packumentCache full:https://registry.npmjs.org/sql-escaper set size:47454 disposed:false
+51 silly fetch manifest undici-types@>=7.24.0 <7.24.7
+52 silly packumentCache full:https://registry.npmjs.org/undici-types cache-miss
+53 http fetch GET 200 https://registry.npmjs.org/undici-types 28ms (cache revalidated)
+54 silly packumentCache full:https://registry.npmjs.org/undici-types set size:214705 disposed:false
+55 silly placeDep ROOT undici-types@7.24.6 OK for: @types/node@25.9.0 want: >=7.24.0 <7.24.7
+56 silly placeDep ROOT aws-ssl-profiles@1.1.2 OK for: mysql2@3.22.3 want: ^1.1.2
+57 silly placeDep ROOT denque@2.1.0 OK for: mysql2@3.22.3 want: ^2.1.0
+58 silly placeDep ROOT generate-function@2.3.1 OK for: mysql2@3.22.3 want: ^2.3.1
+59 silly placeDep ROOT long@5.3.2 OK for: mysql2@3.22.3 want: ^5.3.2
+60 silly placeDep ROOT lru.min@1.1.4 OK for: mysql2@3.22.3 want: ^1.1.4
+61 silly placeDep ROOT named-placeholders@1.1.6 OK for: mysql2@3.22.3 want: ^1.1.6
+62 silly placeDep ROOT sql-escaper@1.3.3 OK for: mysql2@3.22.3 want: ^1.3.3
+63 silly fetch manifest is-property@^1.0.2
+64 silly packumentCache full:https://registry.npmjs.org/is-property cache-miss
+65 http fetch GET 200 https://registry.npmjs.org/is-property 30ms (cache revalidated)
+66 silly packumentCache full:https://registry.npmjs.org/is-property set size:6745 disposed:false
+67 silly placeDep ROOT is-property@1.0.2 OK for: generate-function@2.3.1 want: ^1.0.2
+68 silly reify moves {}
+69 silly audit bulk request {
+69 silly audit   accepts: [ '2.0.0' ],
+69 silly audit   'body-parser': [ '2.2.2' ],
+69 silly audit   bytes: [ '3.1.2' ],
+69 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+69 silly audit   'call-bound': [ '1.0.4' ],
+69 silly audit   'content-disposition': [ '1.1.0' ],
+69 silly audit   'content-type': [ '1.0.5', '2.0.0' ],
+69 silly audit   cookie: [ '0.7.2' ],
+69 silly audit   'cookie-signature': [ '1.2.2' ],
+69 silly audit   debug: [ '4.4.3' ],
+69 silly audit   depd: [ '2.0.0' ],
+69 silly audit   'dunder-proto': [ '1.0.1' ],
+69 silly audit   'ee-first': [ '1.1.1' ],
+69 silly audit   encodeurl: [ '2.0.0' ],
+69 silly audit   'es-define-property': [ '1.0.1' ],
+69 silly audit   'es-errors': [ '1.3.0' ],
+69 silly audit   'es-object-atoms': [ '1.1.1' ],
+69 silly audit   'escape-html': [ '1.0.3' ],
+69 silly audit   etag: [ '1.8.1' ],
+69 silly audit   express: [ '5.2.1' ],
+69 silly audit   finalhandler: [ '2.1.1' ],
+69 silly audit   forwarded: [ '0.2.0' ],
+69 silly audit   fresh: [ '2.0.0' ],
+69 silly audit   'function-bind': [ '1.1.2' ],
+69 silly audit   'get-intrinsic': [ '1.3.0' ],
+69 silly audit   'get-proto': [ '1.0.1' ],
+69 silly audit   gopd: [ '1.2.0' ],
+69 silly audit   'has-symbols': [ '1.1.0' ],
+69 silly audit   hasown: [ '2.0.3' ],
+69 silly audit   'http-errors': [ '2.0.1' ],
+69 silly audit   'iconv-lite': [ '0.7.2' ],
+69 silly audit   inherits: [ '2.0.4' ],
+69 silly audit   'ipaddr.js': [ '1.9.1' ],
+69 silly audit   'is-promise': [ '4.0.0' ],
+69 silly audit   'math-intrinsics': [ '1.1.0' ],
+69 silly audit   'media-typer': [ '1.1.0' ],
+69 silly audit   'merge-descriptors': [ '2.0.0' ],
+69 silly audit   'mime-db': [ '1.54.0' ],
+69 silly audit   'mime-types': [ '3.0.2' ],
+69 silly audit   ms: [ '2.1.3' ],
+69 silly audit   negotiator: [ '1.0.0' ],
+69 silly audit   'object-inspect': [ '1.13.4' ],
+69 silly audit   'on-finished': [ '2.4.1' ],
+69 silly audit   once: [ '1.4.0' ],
+69 silly audit   parseurl: [ '1.3.3' ],
+69 silly audit   'path-to-regexp': [ '8.4.2' ],
+69 silly audit   'proxy-addr': [ '2.0.7' ],
+69 silly audit   qs: [ '6.15.2' ],
+69 silly audit   'range-parser': [ '1.2.1' ],
+69 silly audit   'raw-body': [ '3.0.2' ],
+69 silly audit   router: [ '2.2.0' ],
+69 silly audit   'safer-buffer': [ '2.1.2' ],
+69 silly audit   send: [ '1.2.1' ],
+69 silly audit   'serve-static': [ '2.2.1' ],
+69 silly audit   setprototypeof: [ '1.2.0' ],
+69 silly audit   'side-channel': [ '1.1.0' ],
+69 silly audit   'side-channel-list': [ '1.0.1' ],
+69 silly audit   'side-channel-map': [ '1.0.1' ],
+69 silly audit   'side-channel-weakmap': [ '1.0.2' ],
+69 silly audit   statuses: [ '2.0.2' ],
+69 silly audit   toidentifier: [ '1.0.1' ],
+69 silly audit   'type-is': [ '2.1.0' ],
+69 silly audit   unpipe: [ '1.0.0' ],
+69 silly audit   vary: [ '1.1.2' ],
+69 silly audit   wrappy: [ '1.0.2' ],
+69 silly audit   mysql2: [ '3.22.3' ],
+69 silly audit   '@types/node': [ '25.9.0' ],
+69 silly audit   'undici-types': [ '7.24.6' ],
+69 silly audit   'aws-ssl-profiles': [ '1.1.2' ],
+69 silly audit   denque: [ '2.1.0' ],
+69 silly audit   'generate-function': [ '2.3.1' ],
+69 silly audit   long: [ '5.3.2' ],
+69 silly audit   'lru.min': [ '1.1.4' ],
+69 silly audit   'named-placeholders': [ '1.1.6' ],
+69 silly audit   'sql-escaper': [ '1.3.3' ],
+69 silly audit   'is-property': [ '1.0.2' ]
+69 silly audit }
+70 silly tarball no local data for @types/node@https://registry.npmjs.org/@types/node/-/node-25.9.0.tgz. Extracting by manifest.
+71 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 132ms
+72 silly audit report {}
+73 http fetch GET 200 https://registry.npmjs.org/@types/node/-/node-25.9.0.tgz 190ms (cache miss)
+74 silly ADD node_modules/is-property
+75 silly ADD node_modules/sql-escaper
+76 silly ADD node_modules/named-placeholders
+77 silly ADD node_modules/lru.min
+78 silly ADD node_modules/long
+79 silly ADD node_modules/generate-function
+80 silly ADD node_modules/denque
+81 silly ADD node_modules/aws-ssl-profiles
+82 silly ADD node_modules/undici-types
+83 silly ADD node_modules/@types/node
+84 silly ADD node_modules/mysql2
+85 verbose cwd /home/ubuntu
+86 verbose os Linux 7.0.0-1004-aws
+87 verbose node v20.20.2
+88 verbose npm  v10.8.2
+89 verbose exit 0
+90 info ok

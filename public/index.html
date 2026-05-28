@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergency Response System Dashboard</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f6f9; margin: 0; padding: 20px; color: #333; }
+        .container { max-width: 1000px; margin: 0 auto; background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        h1 { color: #d9534f; border-bottom: 2px solid #eee; padding-bottom: 10px; margin-top: 0; }
+        .status-card { background-color: #dff0d8; color: #3c763d; padding: 15px; border-radius: 4px; margin-bottom: 20px; font-weight: bold; }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th, td { padding: 12px; text-align: left; border-bottom: 1px solid #ddd; }
+        th { background-color: #f8f9fa; color: #555; font-weight: 600; }
+        tr:hover { background-color: #f1f1f1; }
+        .badge { background: #d9534f; color: white; padding: 4px 8px; border-radius: 4px; font-size: 12px; font-weight: bold; text-transform: uppercase; }
+        .badge.resolved { background: #5cb85c; }
+        .no-data { text-align: center; padding: 20px; color: #777; font-style: italic; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚨 Emergency Response Control Center</h1>
+        <div class="status-card">✓ Live Tracking Node Connected to AWS RDS MySQL Database</div>
+        
+        <h3>Recent Incident Logs</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Incident Type</th>
+                    <th>Location</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody id="incident-rows">
+                <tr>
+                    <td colspan="4" class="no-data">Connecting to live streams...</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <script>
+        window.addEventListener('DOMContentLoaded', () => {
+            fetch('/api/incidents')
+                .then(res => res.json())
+                .then(data => {
+                    const tableBody = document.getElementById('incident-rows');
+                    tableBody.innerHTML = ''; // Wipe out placeholder rows
+
+                    if (data.length === 0) {
+                        tableBody.innerHTML = '<tr><td colspan="4" class="no-data">No incidents currently logged in database.</td></tr>';
+                        return;
+                    }
+
+                    // Loop through the data we saw on your screen and append rows
+                    data.forEach(rowItem => {
+                        const tr = document.createElement('tr');
+                        tr.innerHTML = `
+                            <td><strong>#${rowItem.id}</strong></td>
+                            <td>${rowItem.incident_type}</td>
+                            <td>${rowItem.location}</td>
+                            <td><span class="badge ${rowItem.status}">${rowItem.status}</span></td>
+                        `;
+                        tableBody.appendChild(tr);
+                    });
+                })
+                .catch(err => {
+                    console.error('Error fetching data:', err);
+                    document.getElementById('incident-rows').innerHTML = 
+                        '<tr><td colspan="4" style="color: red; text-align: center; font-weight: bold; padding: 20px;">⚠️ Dashboard Sync Error</td></tr>';
+                });
+        });
+    </script>
+</body>
+</html>
